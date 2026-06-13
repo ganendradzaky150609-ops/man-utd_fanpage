@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manchester United Fanpage</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+header{
+background:#da020e;
+padding:20px;
+text-align:center;
+}
+
+header h1{
+font-size:3rem;
+}
+
+nav{
+background:#000;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+}
+
+.hero{
+height:70vh;
+background:url('https://upload.wikimedia.org/wikipedia/commons/7/7a/Old_Trafford_inside_20060726_1.jpg');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h2{
+background:rgba(0,0,0,0.7);
+padding:20px;
+border-radius:10px;
+font-size:2.5rem;
+}
+
+section{
+padding:50px 10%;
+}
+
+.section-title{
+color:#da020e;
+margin-bottom:20px;
+font-size:2rem;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+transition:0.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.card{
+background:#222;
+padding:20px;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+ul li{
+margin:10px 0;
+}
+
+.comment-box{
+background:#222;
+padding:20px;
+border-radius:10px;
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin-top:10px;
+margin-bottom:10px;
+border:none;
+border-radius:5px;
+}
+
+button{
+padding:10px 20px;
+background:#da020e;
+border:none;
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+
+.comment{
+background:#333;
+padding:10px;
+margin-top:10px;
+border-radius:5px;
+}
+
+footer{
+background:#000;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Manchester United Fanpage</h1>
+<p>Glory Glory Man United!</p>
+</header>
+
+<nav>
+<a href="#sejarah">Sejarah</a>
+<a href="#trofi">Trofi</a>
+<a href="#legenda">Legenda</a>
+<a href="#stadion">Old Trafford</a>
+<a href="#galeri">Galeri</a>
+<a href="#komentar">Komentar</a>
+</nav>
+
+<div class="hero">
+<h2>Welcome To The Home Of Red Devils</h2>
+</div>
+
+<section id="sejarah">
+<h2 class="section-title">Sejarah Manchester United</h2>
+
+<div class="card">
+<p>
+Manchester United didirikan pada tahun 1878 dengan nama
+Newton Heath LYR Football Club. Pada tahun 1902,
+klub berganti nama menjadi Manchester United.
+Klub ini berkembang menjadi salah satu klub sepak bola
+terbesar dan paling sukses di dunia.
+</p>
+
+<br>
+
+<p>
+Di bawah Sir Matt Busby dan kemudian Sir Alex Ferguson,
+Manchester United meraih berbagai gelar domestik maupun internasional.
+Klub ini memiliki jutaan pendukung di seluruh dunia.
+</p>
+</div>
+</section>
+
+<section id="trofi">
+<h2 class="section-title">Prestasi & Trofi</h2>
+
+<div class="card">
+<ul>
+<li>20x Juara Liga Inggris</li>
+<li>13x FA Cup</li>
+<li>6x League Cup</li>
+<li>21x FA Community Shield</li>
+<li>3x UEFA Champions League</li>
+<li>1x UEFA Europa League</li>
+<li>1x FIFA Club World Cup</li>
+<li>1x Intercontinental Cup</li>
+</ul>
+</div>
+</section>
+
+<section id="legenda">
+<h2 class="section-title">Legenda Manchester United</h2>
+
+<div class="card">
+<ul>
+<li>Sir Bobby Charlton</li>
+<li>George Best</li>
+<li>Eric Cantona</li>
+<li>Ryan Giggs</li>
+<li>Paul Scholes</li>
+<li>Roy Keane</li>
+<li>David Beckham</li>
+<li>Wayne Rooney</li>
+<li>Cristiano Ronaldo</li>
+<li>Sir Alex Ferguson</li>
+</ul>
+</div>
+</section>
+
+<section id="stadion">
+<h2 class="section-title">Old Trafford</h2>
+
+<div class="card">
+<p>
+Old Trafford adalah stadion kandang Manchester United sejak 1910.
+Stadion ini dijuluki "The Theatre of Dreams"
+dan mampu menampung lebih dari 74.000 penonton.
+</p>
+</div>
+</section>
+
+<section id="galeri">
+<h2 class="section-title">Galeri Manchester United</h2>
+
+<div class="gallery">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Old_Trafford_inside_20060726_1.jpg">
+
+<img src="https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/43/Cristiano_Ronaldo_2018.jpg">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Sir_Alex_Ferguson.jpg">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f7/Wayne_Rooney_2016.jpg">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/David_Beckham_2015.jpg">
+
+</div>
+</section>
+
+<section id="quiz">
+<h2 class="section-title">Quiz Fans MU</h2>
+
+<div class="card">
+<p>Siapa manajer tersukses Manchester United?</p>
+
+<button onclick="cekJawaban('A')">A. Sir Alex Ferguson</button>
+<button onclick="cekJawaban('B')">B. David Moyes</button>
+
+<p id="hasilQuiz"></p>
+</div>
+</section>
+
+<section id="komentar">
+<h2 class="section-title">Komentar Fans</h2>
+
+<div class="comment-box">
+
+<input type="text" id="nama" placeholder="Nama">
+
+<textarea id="pesan" placeholder="Tulis komentar..."></textarea>
+
+<button onclick="tambahKomentar()">Kirim</button>
+
+<div id="daftarKomentar"></div>
+
+</div>
+</section>
+
+<footer>
+<h3>Manchester United Fanpage</h3>
+<p>Created For Red Devils Fans</p>
+</footer>
+
+<script>
+
+function cekJawaban(jawaban){
+
+if(jawaban === 'A'){
+document.getElementById("hasilQuiz").innerHTML =
+"✅ Benar! Sir Alex Ferguson adalah manajer tersukses MU.";
+}
+else{
+document.getElementById("hasilQuiz").innerHTML =
+"❌ Salah. Jawaban yang benar adalah Sir Alex Ferguson.";
+}
+
+}
+
+function tambahKomentar(){
+
+let nama = document.getElementById("nama").value;
+let pesan = document.getElementById("pesan").value;
+
+if(nama === "" || pesan === ""){
+alert("Isi nama dan komentar!");
+return;
+}
+
+let komentar = document.createElement("div");
+komentar.classList.add("comment");
+
+komentar.innerHTML =
+"<strong>" + nama + "</strong><br>" + pesan;
+
+document.getElementById("daftarKomentar")
+.appendChild(komentar);
+
+document.getElementById("nama").value = "";
+document.getElementById("pesan").value = "";
+
+}
+
+</script>
+
+</body>
+</html>
